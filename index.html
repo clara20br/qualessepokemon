@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quem é esse Pokémon?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Tela de seleção de geração -->
+        <div id="start-screen" class="screen active">
+            <h1 class="anime-title">Quem é esse Pokémon?</h1>
+            <p class="subtitle">Escolha a dificuldade (geração):</p>
+            <div class="difficulty-buttons">
+                <button class="diff-btn" data-gen="1">Geração 1 (Kanto)</button>
+                <button class="diff-btn" data-gen="2">Geração 2 (Johto)</button>
+                <button class="diff-btn" data-gen="3">Geração 3 (Hoenn)</button>
+                <button class="diff-btn" data-gen="4">Geração 4 (Sinnoh)</button>
+                <button class="diff-btn" data-gen="5">Geração 5 (Unova)</button>
+            </div>
+        </div>
+
+        <!-- Tela do jogo -->
+        <div id="game-screen" class="screen">
+            <div class="score-board">
+                <span>Placar: <span id="score">0</span></span>
+                <span>Geração <span id="current-gen">1</span></span>
+            </div>
+
+            <h2 class="question-text">Quem é esse Pokémon?</h2>
+
+            <div class="pokemon-display">
+                <img id="pokemon-image" src="" alt="Pokémon misterioso">
+            </div>
+
+            <div id="options-container" class="options-container">
+                <!-- Botões de opção gerados via JS -->
+            </div>
+
+            <div id="feedback" class="feedback"></div>
+
+            <button id="next-btn" class="next-btn hidden">Próximo Pokémon</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
